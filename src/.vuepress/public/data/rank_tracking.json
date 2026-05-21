@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-05-21 14:23:05",
+  "last_updated": "2026-05-21 15:23:05",
   "data": {
     "总排行榜": [
       {
@@ -39,13 +39,13 @@
           {
             "uuid": "9951989c-2df0-3829-9766-b9d3d973d79d",
             "name": "CHYALING",
-            "raw_value": 32299959,
-            "display_value": "448.61 小时",
+            "raw_value": 32318406,
+            "display_value": "448.87 小时",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 5992559
+                "value": 6011006
               },
               {
                 "source": "生存",
@@ -3450,13 +3450,13 @@
           {
             "uuid": "9951989c-2df0-3829-9766-b9d3d973d79d",
             "name": "CHYALING",
-            "raw_value": 2162707,
-            "display_value": "108,135 ❤",
+            "raw_value": 2162907,
+            "display_value": "108,145 ❤",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 230384
+                "value": 230584
               },
               {
                 "source": "生存",
@@ -4633,13 +4633,13 @@
           {
             "uuid": "9951989c-2df0-3829-9766-b9d3d973d79d",
             "name": "CHYALING",
-            "raw_value": 376261,
-            "display_value": "18,813 ❤",
+            "raw_value": 376296,
+            "display_value": "18,815 ❤",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 83284
+                "value": 83319
               },
               {
                 "source": "生存",
@@ -6338,13 +6338,13 @@
           {
             "uuid": "9951989c-2df0-3829-9766-b9d3d973d79d",
             "name": "CHYALING",
-            "raw_value": 3831,
-            "display_value": "3,831",
+            "raw_value": 3832,
+            "display_value": "3,832",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 878
+                "value": 879
               },
               {
                 "source": "生存",
@@ -7834,13 +7834,13 @@
           {
             "uuid": "9951989c-2df0-3829-9766-b9d3d973d79d",
             "name": "CHYALING",
-            "raw_value": 172890,
-            "display_value": "172,890",
+            "raw_value": 172891,
+            "display_value": "172,891",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 64632
+                "value": 64633
               },
               {
                 "source": "生存",
