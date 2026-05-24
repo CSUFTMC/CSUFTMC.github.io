@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-05-24 22:23:06",
+  "last_updated": "2026-05-24 23:23:05",
   "data": {
     "总排行榜": [
       {
@@ -1105,6 +1105,29 @@
             ]
           },
           {
+            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
+            "name": "CHYALING1",
+            "raw_value": 121130,
+            "display_value": "1.68 小时",
+            "sources": [
+              {
+                "source": "主城",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
+                "value": 65852
+              },
+              {
+                "source": "生存",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
+                "value": 27639
+              },
+              {
+                "source": "历史补偿",
+                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
+                "value": 27639
+              }
+            ]
+          },
+          {
             "uuid": "b5800551-f79f-46e2-9e70-2d5596bb21a3",
             "name": "b5800551-f79f-46e2-9e70-2d5596bb21a3",
             "raw_value": 118318,
@@ -1196,29 +1219,6 @@
                 "source": "历史补偿",
                 "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
                 "value": 43247
-              }
-            ]
-          },
-          {
-            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
-            "name": "CHYALING1",
-            "raw_value": 87665,
-            "display_value": "1.22 小时",
-            "sources": [
-              {
-                "source": "主城",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 32387
-              },
-              {
-                "source": "生存",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
-                "value": 27639
-              },
-              {
-                "source": "历史补偿",
-                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
-                "value": 27639
               }
             ]
           },
@@ -3054,6 +3054,29 @@
             ]
           },
           {
+            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
+            "name": "CHYALING1",
+            "raw_value": 4,
+            "display_value": "4",
+            "sources": [
+              {
+                "source": "主城",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
+                "value": 2
+              },
+              {
+                "source": "生存",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
+                "value": 1
+              },
+              {
+                "source": "历史补偿",
+                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
+                "value": 1
+              }
+            ]
+          },
+          {
             "uuid": "17caef4c-4e51-37d6-9b44-ec1f2b830a3b",
             "name": "muling",
             "raw_value": 4,
@@ -3092,29 +3115,6 @@
           {
             "uuid": "664e9cc4-7f33-320b-8b56-a0efe8309dc9",
             "name": "664e9cc4-7f33-320b-8b56-a0efe8309dc9",
-            "raw_value": 3,
-            "display_value": "3",
-            "sources": [
-              {
-                "source": "主城",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 1
-              },
-              {
-                "source": "生存",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
-                "value": 1
-              },
-              {
-                "source": "历史补偿",
-                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
-            "name": "CHYALING1",
             "raw_value": 3,
             "display_value": "3",
             "sources": [
@@ -5451,6 +5451,29 @@
             ]
           },
           {
+            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
+            "name": "CHYALING1",
+            "raw_value": 2880,
+            "display_value": "144 ❤",
+            "sources": [
+              {
+                "source": "主城",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
+                "value": 1500
+              },
+              {
+                "source": "生存",
+                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
+                "value": 690
+              },
+              {
+                "source": "历史补偿",
+                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
+                "value": 690
+              }
+            ]
+          },
+          {
             "uuid": "415fa3a9-416c-355a-ab13-cddadd506da2",
             "name": "Imogen03",
             "raw_value": 2730,
@@ -5660,29 +5683,6 @@
                 "source": "历史补偿",
                 "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
                 "value": 895
-              }
-            ]
-          },
-          {
-            "uuid": "7e6edb35-973e-3da5-9ef8-3d3c82a668a2",
-            "name": "CHYALING1",
-            "raw_value": 1740,
-            "display_value": "87 ❤",
-            "sources": [
-              {
-                "source": "主城",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 360
-              },
-              {
-                "source": "生存",
-                "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/world",
-                "value": 690
-              },
-              {
-                "source": "历史补偿",
-                "root_path": "/home/kanbara/MCSM/tool/Rankings/history_recovery",
-                "value": 690
               }
             ]
           },
