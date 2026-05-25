@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-05-25 20:39:37",
+  "last_updated": "2026-05-25 21:39:37",
   "data": {
     "总排行榜": [
       {
@@ -141,13 +141,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 17154233,
-            "display_value": "238.25 小时",
+            "raw_value": 17165729,
+            "display_value": "238.41 小时",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 6632977
+                "value": 6644473
               },
               {
                 "source": "生存",
@@ -4684,13 +4684,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 271801,
-            "display_value": "13,590 ❤",
+            "raw_value": 271832,
+            "display_value": "13,592 ❤",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 101161
+                "value": 101192
               },
               {
                 "source": "生存",
