@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-05-25 19:39:37",
+  "last_updated": "2026-05-25 20:39:37",
   "data": {
     "总排行榜": [
       {
@@ -141,13 +141,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 17082233,
-            "display_value": "237.25 小时",
+            "raw_value": 17154233,
+            "display_value": "238.25 小时",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 6560977
+                "value": 6632977
               },
               {
                 "source": "生存",
@@ -3552,13 +3552,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 470912,
-            "display_value": "23,546 ❤",
+            "raw_value": 471603,
+            "display_value": "23,580 ❤",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 169202
+                "value": 169893
               },
               {
                 "source": "生存",
@@ -4684,13 +4684,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 271513,
-            "display_value": "13,576 ❤",
+            "raw_value": 271801,
+            "display_value": "13,590 ❤",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 100873
+                "value": 101161
               },
               {
                 "source": "生存",
@@ -6494,13 +6494,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 612,
-            "display_value": "612",
+            "raw_value": 616,
+            "display_value": "616",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 360
+                "value": 364
               },
               {
                 "source": "生存",
@@ -7885,13 +7885,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 16695,
-            "display_value": "16,695",
+            "raw_value": 16703,
+            "display_value": "16,703",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 6817
+                "value": 6825
               },
               {
                 "source": "生存",
