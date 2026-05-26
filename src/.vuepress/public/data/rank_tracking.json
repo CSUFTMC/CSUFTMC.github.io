@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-05-26 14:39:37",
+  "last_updated": "2026-05-26 15:39:37",
   "data": {
     "总排行榜": [
       {
@@ -141,13 +141,13 @@
           {
             "uuid": "5f30b7ad-10d2-3c80-b758-04bb932b0834",
             "name": "LiUAuXe",
-            "raw_value": 17331687,
-            "display_value": "240.72 小时",
+            "raw_value": 17335532,
+            "display_value": "240.77 小时",
             "sources": [
               {
                 "source": "主城",
                 "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoL/main",
-                "value": 6810431
+                "value": 6814276
               },
               {
                 "source": "生存",
