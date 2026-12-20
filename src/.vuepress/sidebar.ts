@@ -5,6 +5,13 @@ export default sidebar({
     // "",
     "history",
     {
+      text: "历史归档",
+      icon: "box-archive",
+      prefix: "archive/",
+      collapsible: true,
+      children: "structure",
+    },
+    {
       text: "文档",
       icon: "laptop-code",
       prefix: "docs/",

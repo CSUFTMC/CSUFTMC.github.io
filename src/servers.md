@@ -7,186 +7,38 @@ comment: false
 photoSwipe: false
 ---
 
-# 🎮 服务器列表概览
+# 🎮 服务器列表
 
-以下是当前开放的 **CSUFTMC** 服务器信息。
+当前开放的是迭代后的 **CSUFTMC 新服**：主世界生存 + 小游戏服，Java 与基岩双端互通，支持离线登录，长期开放。
 
-点击下方对应的快速跳转链接：
+## 🌲 主服务器
 
-👉 [主服务器-Java](#CSUFTserver-Java)  |  [主服务器-基岩](#CSUFTserver-Be)<!-- bot-skip -->
+| 项目 | 内容 |
+| :--- | :--- |
+| Java 版地址 | <CopyText text="play.akihito.dpdns.org" format="bold" /> |
+| 基岩版地址 | <CopyText text="mc1.akihito.dpdns.org" format="bold" /> |
+| 基岩版端口 | <CopyText text="8705" format="bold" /> |
+| 网页地图 | [mc-map.insar.top](https://mc-map.insar.top)（公开，含实时玩家位置） |
+| 启动器下载 | [PCL 森域长物修改版（阿里云直链）](http://47.122.127.164:8707/launcher/PCL-NeoL.exe) |
 
----
+Java 玩家推荐用专用启动器：一键同步整合包后点开始游戏直达进服，详见[加入服务器](./docs/join.md)。基岩玩家在游戏内添加服务器，填上面的地址与端口 8705。
 
-## 🌲 CSUFTMC 主服务器
-> **多世界·无限拓展·双端互通 · 离线登录支持 · 长期开放**
-<!-- bot-block-start -->
-<div style="display: flex; flex-wrap: wrap; gap: 0px 10px;">
+## 玩法概览
 
-[<img src="https://img.shields.io/badge/点此查看-主服务器网页地图-darkgreen?style=for-the-badge" style="zoom:150%;" />](http://frp-add.com:60388/)
+- **主世界生存**：原版生存为主，经济、拍卖行、技能、钓鱼、墓碑、家与地标传送齐全。主世界全防爆，爆炸不破坏方块；地狱与末地允许爆炸破坏方块。
+- **小游戏服**：独立小游戏世界，进服后按游戏内菜单/指令切换。
+- **语音**：整合包内置双语音并已全配置，进服即可用。左 Alt 说话，F9 静音。
 
-[<img src="https://img.shields.io/badge/点此查看-机器、建筑一览表-darkgreen?style=for-the-badge" style="zoom:150%;" />](https://docs.qq.com/sheet/DZUJPU3FWcHBwemxx?tab=BB08J2)
+## 快捷链接
 
-</div>
+- [加入服务器](./docs/join.md)
+- [网页地图](https://mc-map.insar.top)
+- [排行榜](./ranks.md)
+- [玩家守则](./docs/rules.md)
+- [捐赠](./docs/donate.md)
+- [历史与已关闭服务器](./history.md)
+- [历史归档](./archive/)
 
-
-<DecisionGuide 
-  treeId="serverSelection"
-  size="custom"
-  width="100%"
-  height="80px"
-  direction="row"
-  padding="0 24px"
-  gap="35px"
-  icon="🚀" 
-  title="自动选择服务器地址助手"
-  subtitle="根据您的运营商和地理位置，智能匹配最佳的连接线路"
-/>
-<!-- bot-block-end -->
-
-
-
-
-### 💻 Java 版连接 (PC) {#CSUFTserver-Java}
-<!-- bot-block-start -->
-> [<img src="https://img.shields.io/badge/点此查看-Java版进入服务器教程-blue?style=for-the-badge" style="zoom:120%;" />](./docs/join.md#java-guide)
-<!-- bot-block-end -->
-| 线路类型 | 连接地址 | 建议 |
-| :--- | :--- | :--- |
-| **🚀 智能分配** | <CopyText text="csuftmc.dpdns.org" format="bold" /> | `全网首选` |
-| **🌐 移动 IPv6** | <CopyText text="ipv6.csuftmc.dpdns.org" format="bold" /> | `移动直连` |
-| **⚡ 湖北三网** | <CopyText text="frp-tag.com:59465" format="bold" /> | `华中/南方` |
-| **⚓ 宁波三网** | <CopyText text="frp-sun.com:23145" /> | `华东、东部沿海` |
-| **🏔️ 山东三网** | <CopyText text="frp-ten.com:46032" /> | `北方首选` |
-| **☁️ 宁波备用** | <CopyText text="frp-oak.com:55907" /> | `华东备用` |
-<!-- | **⚙️ 山东备用** | <CopyText text="frp-art.com:40054" /> | `北方备用` | -->
-
-
-
----
-
-### 📱 基岩版连接 (手机/Win) {#CSUFTserver-Be}
-<!-- bot-block-start -->
-> [<img src="https://img.shields.io/badge/点此查看-基岩版进入服务器教程-blue?style=for-the-badge" style="zoom:120%;" />](./docs/join.md#bedrock-guide)
-<!-- bot-block-end -->
-| 线路名称 | 服务器地址 | 端口 | 建议 |
-| :--- | :--- | :--- | :--- |
-| **🚀 IPv6 直连** | <CopyText text="ipv6.csuftmc.dpdns.org" format="bold" /> | <CopyText text="19132" format="bold" /> | `流量用户推荐` |
-| **⚡ 湖北三网** | <CopyText text="frp-tag.com" format="bold" /> | <CopyText text="26789" format="bold" /> | `通用稳定线路` |
-
-
-
-
----
-
-
-
-
-<!-- bot-block-start -->
-<details open>
-  <summary style="cursor: pointer; font-weight: bold;">🛰️ 服务器地址实时状态查询</summary>
-
-  <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px;">
-    <ServerQuery defaultHost="frp-oak.com:55907" align="left"
-      :presets="[
-        { name: '智能分配', host: 'csuftmc.dpdns.org' },
-        { name: '湖北三网', host: 'frp-tag.com:59465' },
-        { name: '宁波三网', host: 'frp-sun.com:23145' },
-        { name: '山东三网', host: 'frp-ten.com:46032' },
-        { name: '模组服-湖北', host: 'frp-tag.com:50556' },
-        { name: '模组服-宁波', host: 'frp-oak.com:11280' }
-      ]" />
-  </div>
-</details>
-<!-- bot-block-end -->
-
-::: details 📘 点击查看：名词解释与连接建议
-##### 📚 相关名词解释
-* **IPv6 (直连)**: 路径最简且延迟最低，要求用户网络环境支持 IPv6。
-* **三网 (通用)**: 接入三大运营商骨干网，自动调度最优路径，解决跨网拥塞。
-
-##### 💡 优先顺序建议
-1. **移动 IPv6 直连**：低延迟首选。
-2. **智能分配/湖北三网**：跨网首选，适配大部分环境。
-3. **分地区备用**：北方玩家首选 **山东** 节点，南方玩家首选 **宁波** 节点。
-:::
-
-<!-- bot-block-start -->
-## 🔗 快捷链接
-
-<div style="display: flex; flex-wrap: wrap; gap: 0px 10px;">
-
-
-[<img src="https://img.shields.io/badge/点此查看-文档-blue?style=for-the-badge" style="zoom:160%;" />](./docs/)
-
-
-[<img src="https://img.shields.io/badge/点此查看-排行榜-purple?style=for-the-badge" style="zoom:160%;" />](./ranks.md)
-
-[<img src="https://img.shields.io/badge/点此查看-捐赠倡议-darkgreen?style=for-the-badge" style="zoom:160%;" />](./docs/donate.md)
-
-[<img src="https://img.shields.io/badge/点此查看-已关闭的服务器-red?style=for-the-badge" style="zoom:160%;" />](./history.md)
-</div>
-<!-- bot-block-end -->
-
----
-
-<!-- bot-block-start -->
-## 👥 近期活跃玩家
-<PlayerList />
-<!-- bot-block-end -->
-
-<!-- bot-block-start -->
-<style>
-.server-container {
-  background: var(--c-bg-light);
-  padding: 1.5rem;
-  border-radius: 12px;
-  margin: 1rem 0;
-  border: 1px solid var(--c-border);
-}
-
-.server-container h3 {
-  margin-top: 0;
-  border-bottom: 2px solid var(--c-brand);
-  display: inline-block;
-  padding-bottom: 4px;
-  color: var(--c-text-accent);
-}
-
-/* 优化折叠框内的表格边距与风格 */
-details {
-  background: rgba(128, 128, 128, 0.05);
-  padding: 0.5rem 1rem;
-  border-radius: 8px;
-  margin: 1rem 0;
-}
-
-details summary {
-  cursor: pointer;
-  font-weight: bold;
-  color: var(--c-brand);
-}
-
-details table {
-  width: 100%;
-  margin: 0.5rem 0;
-}
-
-/* 移动端表格优化 */
-@media (max-width: 719px) {
-  .server-container {
-    padding: 1rem;
-  }
-}
-</style>
-<!-- bot-block-end -->
-
-<!-- bot-block-start -->
 <script setup>
-import PlayerList from "@source/.vuepress/components/PlayerList.vue";
-import ServerStatus from "@source/.vuepress/components/ServerStatus.vue";
 import CopyText from "@source/.vuepress/components/CopyText.vue";
-import ServerQuery from "@source/.vuepress/components/ServerQuery.vue";
-import McProfile from "@source/.vuepress/components/McProfile.vue";
-import DecisionGuide from "@source/.vuepress/components/DecisionGuide.vue";
 </script>
-<!-- bot-block-end -->

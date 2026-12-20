@@ -30,7 +30,7 @@ config:
   bento:
     - type: hero
       title: "主服务器"
-      desc: "纯粹原版体验，拥有完善的经济系统与自由贸易。支持多世界，无限拓展性，支持离线登录。长期不删档，让每一块方块都有意义。"
+      desc: "迭代后的新服：主世界生存加小游戏服，Java 与基岩双端互通，支持离线登录。专用启动器一键同步整合包，点开始游戏直达进服。"
       chip: "服务器"
       chipClass: "green"
       img: "/assets/image/a01.webp"
@@ -38,21 +38,21 @@ config:
 
 
     - type: medium
-      title: "资源大陆"
-      desc: "感官震撼与财富挖掘的终极猎场。 这里是超越常规的奇幻疆域，汇集了各种罕见的新型地貌与壮丽奇观，矿产储量更是普通世界的 3 倍。为了让每一场冒险都保持极致的新鲜感，世界生态会不定期重置刷新。(请勿在此世界兴建建筑)"
+      title: "主世界生存"
+      desc: "原版生存为主：拍卖行、游戏币与点券、技能、钓鱼、墓碑、家与地标。主世界全防爆，建筑安心；地狱与末地允许爆炸，机器玩法照常。"
       chip: "世界"
       chipClass: "blue"
 
     - type: medium
-      title: "绿洲世界"
-      desc: "在极简的沙漠地貌中挑战生存极限。我们针对 0-255 高度区间进行了深度性能优化，确保超轻量级的渲染与加载。无论是低配移动端还是办公笔记本，都能在这里流畅开启一场远离尘嚣的隐居之旅，感受大漠孤烟的独特美学。"
+      title: "小游戏服"
+      desc: "独立小游戏世界挂在同一入口下，进服后按菜单切换。生存玩累了就来一局。"
       chip: "世界"
       chipClass: "blue"
 
     - type: wide
-      title: "红石试验"
-      desc: "专门为红石开发者与生电大佬准备。支持创造模式测试、投影同步，让每一颗红石都能发挥最大效能。"
-      chip: "世界"
+      title: "一键进服与双语音"
+      desc: "专用启动器按电脑配置自动选完整版或轻量版整合包，同步后直达进服。近场语音加全频道语音全配置，左 Alt 说话、F9 静音。"
+      chip: "体验"
       chipClass: "blue"
 
 
@@ -74,12 +74,12 @@ config:
       desc: "跨服聊天互通，活跃的 QQ 交流群。我们不仅是服务器，更是一个温暖、互助的技术爱好者社区。"          
     - type: wide
       title: "玩家驱动的经济系统"
-      desc: "完全由玩家主导的市场生态。通过全球贸易与箱子商店，你可以自由定价、交换物资。繁荣的社会秩序由你亲手构建。"
+      desc: "拍卖行自由定价、竞价与一口价，游戏币日常结算，点券活动兑换。玩家主导的市场生态。"
       chip: "玩法"
       chipClass: "yellow"
     - type: wide
-      title: "世界之间自由穿梭"
-      desc: "你的装备、成就与等级将在各个世界间实时同步。无论是在生存区积累物资，还是在建筑区挥洒灵感，一切皆可无缝衔接。"
+      title: "网页地图与排行榜"
+      desc: "公开网页地图实时看玩家位置与建筑全貌，排行榜每 5 分钟自动更新。"
       chip: "玩法"
       chipClass: "yellow"       
 
@@ -112,8 +112,8 @@ config:
     title: "当前重点：体验优化与社区扩张"
     current: true
     items:
-      - "开启多平台招新计划，吸纳更多热爱建筑与技术的伙伴。"
-      - "完善新手入服引导，降低上手门槛。"
+      - "服务器迭代完成：新服主世界加小游戏服上线，专用启动器一键进服。"
+      - "网页地图与排行榜实时数据上线。"
   - date: "2026 Q2"
     title: "计划：架构细化与功能互通"
     items:
@@ -122,10 +122,10 @@ config:
   # 4. 常见问题 (FAQ)
   faq:
     - q: "如何加入服务器？"
-      a: "只需简单三步：<br>1. 前往<a href='https://www.csuftmc.dpdns.org/servers.html' target='_blank'  rel='noopener noreferrer'>服务器列表</a>复制服务器地址；<br>2. 在 Minecraft 客户端点击「多人游戏」-「添加服务器」；<br>3. 填入地址并保存，点击进入即可开启旅程。初次进入请记得查看群公告完成绑定。"
+      a: "Java 玩家下载专用启动器，一键同步整合包后点开始游戏直达进服；基岩玩家添加 mc1.akihito.dpdns.org 端口 8705。详见加入服务器文档。"
       open: true
     - q: "对客户端版本有要求吗？"
-      a: "原生支持 Java 1.21.10，同时兼容Java 1.18-1.21.10。"
+      a: "Java 版用专用启动器自动同步对应版本整合包，无需手动选版本；基岩版添加服务器即可加入。"
     - q: "需要购买正版账户吗？"
       a: "不需要。但我们强烈提倡您购买并使用<a href='https://www.minecraft.net/'  target='_blank'  rel='noopener noreferrer'>Minecraft 正版</a>，以支持游戏开发者，并获得更安全、更完整的游戏体验。但为了让尽可能多的爱好者加入游戏，我们选择了离线登录。"
     - q: "我必须是社区成员或本校学生吗？"
@@ -148,12 +148,12 @@ config:
     links:
       - text: "服务器列表"
         url: "https://www.csuftmc.dpdns.org/servers.html"
-      - text: "安装教程"
-        url: "https://www.csuftmc.dpdns.org/docs/setup.html"
+      - text: "加入服务器"
+        url: "https://www.csuftmc.dpdns.org/docs/join.html"
       - text: "捐赠方式"
         url: "https://www.csuftmc.dpdns.org/docs/donate.html"
     contact:
-      addr: "csuftmc.dpdns.org"
+      addr: "play.akihito.dpdns.org"
       douyin: "CSUFTMC"
 
 copyright: false

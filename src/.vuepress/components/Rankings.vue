@@ -58,7 +58,7 @@
         </div>
       </div>
 
-      <div class="update-footer">(每小时更新一次) 最后更新于: {{ lastUpdated }}</div>
+      <div class="update-footer">(每 5 分钟更新一次) 最后更新于: {{ lastUpdated }}</div>
     </div>
 
     <McProfile
@@ -154,7 +154,7 @@ export default {
     }
   },
   mounted() {
-    fetch('/data/rank.json')
+    fetch('https://mc-map.insar.top/data/rank.json')
       .then(res => res.json())
       .then(json => {
         this.rankData = json.data;
@@ -164,7 +164,8 @@ export default {
         this.$nextTick(() => {
           this.startAutoScroll();
         });
-      });
+      })
+      .catch(() => { this.loading = false; });
   },
   beforeUnmount() {
     // 销毁组件时清除定时器
