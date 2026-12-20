@@ -145,7 +145,7 @@ export default {
       this.loadingRank = true;
       try {
         if (!this.rankData) {
-          const res = await fetch('/data/rank.json');
+          const res = await fetch('https://mc-map.insar.top/data/rank.json');
           const json = await res.json();
           this.rankData = json.data;
         }
