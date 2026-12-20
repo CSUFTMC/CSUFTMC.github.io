@@ -107,11 +107,7 @@ export default {
       try {
         await new Promise(resolve => setTimeout(resolve, 400));
         const timestamp = new Date().getTime();
-        const res = await fetch(`https://api.mcsrvstat.us/3/${this.host}`, {
-            method: 'GET',
-            cache: 'no-store',
-            headers: { 'Pragma': 'no-cache', 'Cache-Control': 'no-cache, no-store, must-revalidate' }
-        });
+        const res = await fetch(`https://mc-map.insar.top/status/3/${this.host}`);
         const raw = await res.json();
         const data = {
           pureMotd: raw.motd?.clean?.join(' '),
