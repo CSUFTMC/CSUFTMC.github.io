@@ -13,6 +13,10 @@ photoSwipe: false
 
 ## 🌲 主服务器
 
+<ClientOnly>
+  <ServerStatus host="play.akihito.dpdns.org" />
+</ClientOnly>
+
 | 项目 | 内容 |
 | :--- | :--- |
 | Java 版地址 | <CopyText text="play.akihito.dpdns.org" format="bold" /> |
@@ -41,4 +45,5 @@ Java 玩家推荐用专用启动器：一键同步整合包后点开始游戏直
 
 <script setup>
 import CopyText from "@source/.vuepress/components/CopyText.vue";
+import ServerStatus from "@source/.vuepress/components/ServerStatus.vue";
 </script>

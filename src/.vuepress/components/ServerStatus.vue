@@ -107,17 +107,22 @@ export default {
       try {
         await new Promise(resolve => setTimeout(resolve, 400));
         const timestamp = new Date().getTime();
-        const res = await fetch(`https://motd.minebbs.com/api/status?host=${this.host}&_t=${timestamp}`, {
+        const res = await fetch(`https://api.mcsrvstat.us/3/${this.host}`, {
             method: 'GET',
             cache: 'no-store',
             headers: { 'Pragma': 'no-cache', 'Cache-Control': 'no-cache, no-store, must-revalidate' }
         });
-        const data = await res.json();
+        const raw = await res.json();
+        const data = {
+          pureMotd: raw.motd?.clean?.join(' '),
+          version: raw.version,
+          players: raw.players,
+        };
         this.serverData = data;
-        
-        if (data.status === 'online') {
+
+        if (raw.online) {
           this.isOnline = true;
-          this.parsePlayers(data.players?.sample);
+          this.playerList = (raw.players?.list || []).map(p => p.name);
         } else {
           this.isOnline = false;
           this.statusText = "服务器超时或离线，请刷新重试";
