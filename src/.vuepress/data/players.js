@@ -37,7 +37,7 @@ export const playerGroups = {
       customInfo: [{ label: '状态', value: '活跃' }]
     },
     {
-      username: "CHYALING",
+      username: "HatsuneMiku_cyl",
       role: "建筑师",
       joinDate: "2025-11-18",
       desc: "服务器御用建筑师。",

@@ -30,7 +30,7 @@ tag:
 | :--- | :--- |
 | **技术组** | <PlayerList username="Ceceport,Declan" size="small" /> |
 | **宣传组** | <PlayerList username="Aragron_" size="small" /> |
-| **建设组** | <PlayerList username="CHYALING" size="small" /> |
+| **建设组** | <PlayerList username="HatsuneMiku_cyl" size="small" /> |
 
 <script setup>
 import PlayerList from "@source/.vuepress/components/PlayerList.vue";

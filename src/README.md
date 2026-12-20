@@ -95,7 +95,7 @@ config:
     - title: "大厅建筑群"
       img: "/assets/image/b03.webp"
       class: "large"
-    - title: "CHYALING的街区"
+    - title: "HatsuneMiku_cyl的街区"
       img: "/assets/image/b04.webp"
       class: "tall"
 
@@ -139,7 +139,7 @@ config:
     - Ceceport
     - Declan
     - Aragron_
-    - CHYALING
+    - HatsuneMiku_cyl
     - ovo_Chen
 
   # 6. 页脚 (Footer)
